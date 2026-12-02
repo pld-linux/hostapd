@@ -6,12 +6,12 @@ Summary:	HostAP - acts as an access point
 Summary(es.UTF-8):	HostAP - actúa como un punto de acceso
 Summary(pl.UTF-8):	HostAP - praca jako access point
 Name:		hostapd
-Version:	2.12
+Version:	2.12.1
 Release:	1
 License:	BSD
 Group:		Daemons
 Source0:	https://w1.fi/releases/%{name}-%{version}.tar.gz
-# Source0-md5:	8db8b01b733754b69bd95e2ccb7f0c14
+# Source0-md5:	c36379dda2dbd740d4df0ecca1fab8dd
 Source1:	%{name}.init
 Source2:	%{name}.service
 Source3:	%{name}@.service
